@@ -629,3 +629,12 @@ footer nav{max-width:500px}
  .site-footer .brand-icon{width:39px;height:37px}
  .site-footer .footer-main{gap:20px 10px}
 }
+
+/* Comfortable mobile touch targets and room for the original lettering. */
+@media(max-width:640px){
+ .site-footer .footer-links a{display:flex;align-items:center;min-height:44px;padding:8px 0}
+ .site-footer .footer-phone{display:flex;align-items:center;min-height:44px}
+ .site-footer .footer-address{display:block;min-height:44px;padding:7px 0}
+ .county-ticker-note{font-size:11px}
+ .years-band,.county-ticker,.site-footer,.main-nav{max-width:100%}
+}
