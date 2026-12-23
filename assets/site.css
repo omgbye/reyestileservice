@@ -97,6 +97,8 @@ nav{position:sticky;top:10px;z-index:50;background:var(--ink);color:#fff;border-
 .story-photo img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .story-photo figcaption{color:#fff;padding:16px 20px;font-size:14px;line-height:1.5}
 .story-photo figcaption b{color:var(--lime)}
+.story-logo{margin-top:16px;padding:clamp(24px,3vw,36px);background:var(--white);border-radius:22px}
+.story-logo img{display:block;width:100%;max-width:440px;height:auto;margin:0 auto}
 .story-copy .lede{font-family:"Inter Tight",Inter,sans-serif;font-size:clamp(27px,3vw,40px);font-weight:650;letter-spacing:-.025em;line-height:1.22;margin:4px 0 26px}
 .story-copy p{color:var(--muted);font-size:17.5px;margin:0 0 20px;max-width:640px}
 .story-copy p b{color:var(--ink)}
@@ -727,3 +729,4 @@ footer nav{max-width:500px}
  .faq-list details p{margin-bottom:0;padding-bottom:14px;line-height:1.48}
  .faq-list details p:last-child{padding-bottom:20px}
 }
+.hero h1 .h1-area{display:block;font-size:.52em;letter-spacing:-.035em;line-height:1.15;margin-top:.4em}
