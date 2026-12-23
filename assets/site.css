@@ -470,15 +470,6 @@ footer nav{max-width:500px}
  font:700 15px/1.25 Inter,system-ui,sans-serif;letter-spacing:-.015em;
  color:var(--ink);text-align:center;margin:0;
 }
-.county-ticker-toggle{
- display:none;position:absolute;right:clamp(20px,4vw,48px);top:50%;
- transform:translateY(-50%);align-items:center;justify-content:center;gap:5px;
- min-height:44px;padding:8px 11px;border:1px solid var(--line);
- border-radius:99px;background:#fff;color:var(--ink);font-size:12px;
- font-weight:650;cursor:pointer;
-}
-.county-ticker-toggle:hover{background:var(--card)}
-.ticker-play-icon{font-size:12px;line-height:1}
 .county-marquee{overflow:hidden;margin-inline:4%;min-width:0}
 .county-marquee-track{display:flex;--visible:3}
 .county-logo-group{display:flex;align-items:center;flex:none;width:100%;margin:0;padding:12px 0;list-style:none}
@@ -487,30 +478,18 @@ footer nav{max-width:500px}
 .county-logo img[src*="lee-county"]{width:min(81%,249px)}
 .county-logo img[src*="collier-county"]{width:min(75%,228px)}
 .county-logo img[src*="charlotte-county"]{width:min(66%,196px)}
-.county-logo-duplicate,.county-group-clone{display:none}
 .county-ticker-note{font-size:11px;line-height:1.5;color:var(--muted);text-align:center;margin:10px 16px 0;text-wrap:balance}
 @media(max-width:720px){
- .county-ticker{border-radius:20px;padding:16px 0;margin-top:8px}
- .county-ticker-head{justify-content:space-between;margin:0;padding:0 16px;gap:12px}
- .county-ticker h2{font-size:15px;text-align:left}
- .county-ticker-toggle{position:static;transform:none;flex:none}
- .county-marquee-track{--visible:2}
- .county-logo{height:clamp(64px,16vw,100px)}
- .county-logo-group{flex-wrap:wrap;justify-content:center}
+ .county-ticker{border-radius:20px;padding:20px 0;margin-top:8px}
+ .county-ticker-head{justify-content:center;margin:0;padding:0 12px}
+ .county-marquee{margin-inline:1%}
+ .county-logo{height:clamp(50px,15vw,98px)}
+ .county-logo-group{padding:14px 0 4px}
+ .county-logo img[src*="lee-county"]{width:95%}
+ .county-logo img[src*="collier-county"]{width:90%}
+ .county-logo img[src*="charlotte-county"]{width:78%}
 }
-@media(prefers-reduced-motion:no-preference){
- .county-ticker[data-ready="true"] .county-ticker-toggle{display:inline-flex}
- .county-ticker[data-ready="true"] .county-logo-group{flex-wrap:nowrap;justify-content:flex-start}
- .county-ticker[data-ready="true"] .county-logo-duplicate{display:flex}
- .county-ticker[data-ready="true"] .county-marquee-track{animation:county-marquee-scroll 12s ease-in-out infinite}
- .county-ticker[data-paused="true"] .county-marquee-track{animation-play-state:paused}
-}
-@keyframes county-marquee-scroll{
- 0%,27%{transform:translateX(0)}
- 33.333%,60%{transform:translateX(calc(-100% / var(--visible)))}
- 66.667%,93%{transform:translateX(calc(-200% / var(--visible)))}
- 100%{transform:translateX(calc(-300% / var(--visible)))}
-}
+.legacy-lockup .company-line{display:block;width:100%;height:auto;max-width:100%}
 
 /* Restore the exact original REYES TILE lettering from the existing artwork.
    Alpha mask preserves its custom glyphs; white + original blue ensure dark-header contrast. */
@@ -523,24 +502,20 @@ footer nav{max-width:500px}
  mask:url("legacy-logo.png") center/contain no-repeat;
 }
 .legacy-wordmark img{position:absolute;inset:0;width:100%;height:100%;opacity:0}
-.legacy-subtitle{font:700 clamp(8.5px,.8vw,11px)/1 Inter,system-ui,sans-serif;letter-spacing:.26em;color:#f3f4f7;white-space:nowrap;text-align:left}
 @supports not ((mask: url("legacy-logo.png")) or (-webkit-mask: url("legacy-logo.png"))){
  .legacy-wordmark{background:transparent}.legacy-wordmark img{opacity:1;filter:brightness(0) invert(1)}
 }
 @media(min-width:981px) and (max-width:1120px){
  .main-nav .legacy-lockup{width:184px}
- .main-nav .legacy-subtitle{font-size:8px;letter-spacing:.22em}
 }
 @media(max-width:980px){
  .main-nav .legacy-lockup{width:clamp(144px,40vw,208px)}
- .main-nav .legacy-subtitle{font-size:8px;letter-spacing:.2em}
  .main-nav .legacy-brand{gap:7px}
 }
 @media(max-width:420px){
  .main-nav .nav-cta{display:none}
  .main-nav .menu-toggle{margin-left:auto}
  .main-nav .legacy-lockup{width:clamp(151px,47vw,194px)}
- .main-nav .legacy-subtitle{font-size:8.2px}
 }
 
 /* Prevent the experience strip from cramming text and circular badges into a phone-width row. */
@@ -604,7 +579,6 @@ footer nav{max-width:500px}
  .site-footer .footer-reach{grid-column:1/-1}
  .site-footer .footer-links a{padding:6px 0;min-height:30px}
  .site-footer .footer-brand .legacy-lockup{width:clamp(170px,47vw,205px)}
- .site-footer .legacy-subtitle{font-size:8px}
  .site-footer .footer-bottom{display:grid;gap:6px;padding-top:15px}
 }
 @media(max-width:360px){

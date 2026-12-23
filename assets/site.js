@@ -10,20 +10,6 @@
     document.addEventListener('click',function(event){if(!nav.contains(event.target)&&toggle.getAttribute('aria-expanded')==='true'){menu(false);}});
     window.matchMedia('(min-width: 981px)').addEventListener('change',function(){menu(false);});
   }
-  // Accessible marquee: animation starts only when its pause control is available.
-  var ticker=document.querySelector('.county-ticker');
-  var tickerToggle=document.querySelector('.county-ticker-toggle');
-  if(ticker&&tickerToggle){
-    tickerToggle.addEventListener('click',function(){
-      var paused=ticker.dataset.paused!=='true';
-      ticker.dataset.paused=String(paused);
-      tickerToggle.setAttribute('aria-pressed',String(paused));
-      tickerToggle.setAttribute('aria-label',paused?'Play county logo ticker':'Pause county logo ticker');
-      tickerToggle.querySelector('.ticker-toggle-text').textContent=paused?'Play':'Pause';
-      tickerToggle.querySelector('.ticker-play-icon').textContent=paused?'▶':'Ⅱ';
-    });
-    ticker.dataset.ready='true';
-  }
   // Compatibility with legacy story hash links.
   if(document.body.classList.contains('home-body')&&['#/our-story','#our-story'].includes(location.hash)){location.replace('our-story');return;}
   var form=document.getElementById('quote-form');
