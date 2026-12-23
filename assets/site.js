@@ -58,3 +58,11 @@
     update();
   }).observe(gallery);
 })();
+
+const heroCall=document.querySelector('.hero-btns .call');
+const floatingCall=document.querySelector('.call-bar');
+if(heroCall && floatingCall){
+  new IntersectionObserver(([entry])=>{
+    floatingCall.classList.toggle('in-hero',entry.boundingClientRect.bottom>70);
+  },{rootMargin:'-70px 0px 0px 0px',threshold:[0,1]}).observe(heroCall);
+}
