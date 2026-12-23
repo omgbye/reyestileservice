@@ -27,3 +27,49 @@
     if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done,fallback);}else{fallback();}
   });
 })();
+
+(function(){
+  const gallery=document.querySelector('.showcase');
+  if(!gallery)return;
+  const strip=gallery.querySelector('.photo-strip');
+  const controls=gallery.querySelector('.photo-controls');
+  const [prev,toggle,next]=controls.children;
+  const motion=matchMedia('(prefers-reduced-motion: reduce)');
+  let paused=motion.matches, visible=false, timer, moving=false, start;
+  function schedule(){
+    clearTimeout(timer);
+    toggle.textContent=paused?'Play':'Pause';
+    if(!paused && visible && !document.hidden)timer=setTimeout(()=>slide(1),4000);
+  }
+  function slide(direction){
+    if(moving)return;
+    const distance=strip.children[1].offsetLeft-strip.children[0].offsetLeft;
+    const back=direction<0;
+    if(back)strip.prepend(strip.lastElementChild);
+    const shift='translateX(-'+distance+'px)';
+    moving=true;
+    const anim=strip.animate({transform:back?[shift,'translateX(0)']:['translateX(0)',shift]},
+      {duration:motion.matches?0:650,easing:'cubic-bezier(.22,.61,.36,1)'});
+    anim.onfinish=()=>{
+      if(!back)strip.append(strip.firstElementChild);
+      moving=false;
+    };
+    schedule();
+  }
+  prev.onclick=()=>slide(-1);
+  next.onclick=()=>slide(1);
+  toggle.onclick=()=>{paused=!paused;schedule()};
+  strip.addEventListener('touchstart',e=>{start=e.touches[0];clearTimeout(timer)},{passive:true});
+  strip.addEventListener('touchend',e=>{
+    const end=e.changedTouches[0], dx=start.clientX-end.clientX;
+    if(Math.abs(dx)>Math.max(35,Math.abs(start.clientY-end.clientY)))slide(Math.sign(dx));
+    schedule();
+  });
+  strip.addEventListener('touchcancel',schedule);
+  document.addEventListener('visibilitychange',schedule);
+  motion.onchange=()=>{paused=motion.matches;schedule()};
+  new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;if(visible)for(const image of strip.children)image.loading="eager";schedule()}).observe(gallery);
+  controls.hidden=false;
+  gallery.classList.add('ready');
+  schedule();
+})();

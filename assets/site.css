@@ -264,7 +264,7 @@ button,input,select,textarea{font:inherit}
 .site-header{position:sticky;top:10px;z-index:70}
 .main-nav{position:relative;top:auto;border-radius:18px;padding:11px 15px;gap:20px;min-height:64px}
 .logo{display:flex;align-items:center;gap:9px;min-width:0;line-height:1;white-space:nowrap}
-.brand-icon{flex:none;width:47px;height:43px}
+.brand-icon{flex:none;width:56.4px;height:51.6px}
 .brand-wordmark{display:grid;gap:4px}
 .brand-wordmark strong{font-family:"Inter Tight",Inter,sans-serif;font-weight:800;font-size:36px;letter-spacing:-.026em;line-height:.86}
 .brand-wordmark>span{font-family:Inter,system-ui,sans-serif;font-weight:650;font-size:8.1px;letter-spacing:.075em;line-height:1}
@@ -328,7 +328,7 @@ section{padding:64px 24px}
 .story-copy p{line-height:1.7}
 footer{padding:43px 24px 26px}
 footer .logo{width:max-content;max-width:100%}
-footer .brand-icon{width:47px;height:43px}
+footer .brand-icon{width:56.4px;height:51.6px}
 footer .brand-wordmark strong{font-size:36px}
 footer nav{max-width:500px}
 [id]{scroll-margin-top:100px}
@@ -338,14 +338,14 @@ footer nav{max-width:500px}
  .main-nav{gap:12px}.nav-links{gap:12px}
  .nav-links a{font-size:13px}.nav-cta .btn{padding:11px 13px}
  .brand-wordmark strong{font-size:32px}.brand-wordmark>span{font-size:7.4px}
- .brand-icon{width:43px}
+ .brand-icon{width:51.6px}
 }
 @media(max-width:980px){
  body{padding:7px 7px calc(82px + env(safe-area-inset-bottom,0px))}
  .site-header{top:7px}
  .main-nav{padding:10px 11px;border-radius:16px;gap:9px;flex-wrap:nowrap;min-height:59px}
  .logo{gap:6px}
- .brand-icon{width:38px;height:36px}
+ .brand-icon{width:45.6px;height:43.2px}
  .brand-wordmark strong{font-size:29px}
  .brand-wordmark>span{font-size:6.7px;letter-spacing:.055em}
  .menu-toggle{order:3;display:grid;place-content:center;gap:4px;background:transparent;border:1px solid #ffffff3a;border-radius:11px;width:44px;height:44px;flex:none;cursor:pointer}
@@ -544,7 +544,7 @@ footer nav{max-width:500px}
 }
 .site-footer .footer-brand{min-width:0;max-width:450px}
 .site-footer .legacy-brand{width:max-content;max-width:100%;margin-bottom:15px}
-.site-footer .brand-icon{width:47px;height:43px}
+.site-footer .brand-icon{width:56.4px;height:51.6px}
 .site-footer .footer-brand p{font-size:14px;color:#bac1ce;line-height:1.6;max-width:360px}
 .site-footer .footer-cta{max-width:370px;min-width:0;flex:1}
 .site-footer .footer-cta h2{font:700 clamp(23px,3vw,34px)/1.05 "Inter Tight",Inter,sans-serif;margin:0 0 14px;letter-spacing:-.035em}
@@ -583,7 +583,7 @@ footer nav{max-width:500px}
 }
 @media(max-width:360px){
  .site-footer{padding:22px 15px 18px}
- .site-footer .brand-icon{width:39px;height:37px}
+ .site-footer .brand-icon{width:46.8px;height:44.4px}
  .site-footer .footer-main{gap:20px 10px}
 }
 
@@ -617,3 +617,21 @@ footer nav{max-width:500px}
  .years-band p{font-size:clamp(20px,5.6vw,28px)}
  .years-band{padding:22px 14px}
 }
+
+.showcase{padding:clamp(22px,3vw,42px) 0 0}
+.showcase-head,.photo-controls:not([hidden]){display:flex;align-items:center;gap:6px}
+.showcase-head{justify-content:space-between;margin:0 4px 16px}
+.showcase h2{font:800 clamp(23px,3.3vw,48px)/1.05 "Inter Tight",Inter,sans-serif;letter-spacing:-.04em;margin:0}
+.photo-controls button{border:0;border-radius:30px;background:white;color:var(--ink);height:44px;min-width:44px;font:600 21px Inter,sans-serif;cursor:pointer}
+.photo-controls button:nth-child(2){font-size:13px;width:68px}
+.photo-controls button:hover{background:var(--lime)}
+.photo-window{overflow:auto;border-radius:20px}
+.showcase.ready .photo-window{overflow:hidden;touch-action:pan-y pinch-zoom}
+.photo-strip{display:flex;gap:12px}
+.photo-strip img{flex:none;width:calc((100% - 24px)/3);height:clamp(240px,29vw,425px);object-fit:cover;border-radius:18px}
+@media(max-width:760px){
+ .photo-strip img{width:83%;height:clamp(255px,78vw,360px)}
+ .showcase-head{margin:0 0 10px}
+ .photo-controls:not([hidden]){gap:4px}
+}
+@media(max-width:370px){.showcase h2{max-width:7ch}}
