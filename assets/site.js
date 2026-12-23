@@ -66,3 +66,52 @@ if(heroCall && floatingCall){
     floatingCall.classList.toggle('in-hero',entry.boundingClientRect.bottom>70);
   },{rootMargin:'-70px 0px 0px 0px',threshold:[0,1]}).observe(heroCall);
 }
+
+(function(){
+  const layout=document.querySelector('.faq-layout');
+  if(!layout)return;
+  const pane=layout.querySelector('#faq-answer');
+  const wide=matchMedia('(min-width:851px)');
+  const entries=[...layout.querySelectorAll('details')];
+  let selected=0, topic;
+  const buttons=entries.map((item,i)=>{
+    if(item.previousElementSibling.matches('h3'))topic=item.previousElementSibling.textContent;
+    const button=document.createElement('button');
+    button.type='button';
+    button.textContent=item.querySelector('summary').textContent;
+    button.dataset.topic=topic;
+    button.setAttribute('aria-controls',pane.id);
+    item.before(button);
+    button.onclick=()=>{
+      select(i);
+      const rect=pane.getBoundingClientRect();
+      if(rect.top<94)window.scrollBy(0,rect.top-104);
+      else if(rect.bottom>innerHeight && rect.top>110)
+        window.scrollBy(0,Math.min(rect.top-104,rect.bottom-innerHeight+16));
+    };
+    item.addEventListener('toggle',()=>{if(!wide.matches && item.open)selected=i});
+    return button;
+  });
+  function select(i){
+    selected=i;
+    buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)));
+    const label=document.createElement('div');
+    label.className='topic';
+    label.textContent=buttons[i].dataset.topic;
+    const heading=document.createElement('h3');
+    heading.textContent=buttons[i].textContent;
+    pane.firstElementChild.replaceChildren(label,heading,entries[i].querySelector('p').cloneNode(true));
+  }
+  function resize(){
+    layout.classList.toggle('split',wide.matches);
+    pane.hidden=!wide.matches;
+    entries.forEach((item,i)=>{
+      item.hidden=wide.matches;
+      buttons[i].hidden=!wide.matches;
+    });
+    if(wide.matches)select(selected);
+    else entries[selected].open=true;
+  }
+  wide.addEventListener('change',resize);
+  resize();
+})();
