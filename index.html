@@ -155,8 +155,8 @@ if (/^\/(index|our-story)\.html$/.test(location.pathname))
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=27a">
-<script src="assets/site.js?v=26p" defer></script>
+<link rel="stylesheet" href="assets/site.css?v=27b">
+<script src="assets/site.js?v=27b" defer></script>
 </head>
 <body class="home-body">
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-528L59MJ"
@@ -429,14 +429,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <details name="tile-faq"><summary>How much will my project cost?</summary><p>Price depends on the area, surface preparation, tile size and pattern. We measure on site for free and provide a written estimate.</p><p>Before you order, we can help you account for cuts, pattern matching and spare tiles. Call <a href="tel:+12395608243">(239) 560-8243</a> to schedule a visit.</p></details>
       <p class="faq-help">Still have a question? Call <a href="tel:+12395608243">(239) 560-8243</a>.</p>
     </div>
-    <aside id="faq-answer" hidden>
+    <div id="faq-answer" role="region" aria-label="Selected answer" hidden>
       <div aria-live="polite" aria-atomic="true"></div>
       <div class="faq-foot">
         <div class="signature"><span>Reyes Tile</span>Installation team</div>
         <div class="helpful" role="group" aria-label="Was this answer helpful?">Helpful? <button type="button">Yes</button><button type="button">No</button></div>
         <span class="faq-result" role="status"></span>
       </div>
-    </aside>
+    </div>
   </div>
 </section>
 
@@ -459,7 +459,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
   <form class="quote-card" id="quote-form">
     <h3>Prepare your quote request</h3>
-    <p>Tell us about your project, then copy the details to share with us. This form does not send your information automatically. You can also <a href="tel:+12395608243">call us directly</a>.</p>
+    <p>Tell us about your project, then copy the details to share with us. This form does not send your information automatically. You can also <a href="tel:+12395608243">call us directly</a>. See our <a href="/privacy">Privacy Policy</a>.</p>
     <div class="field"><label for="q-name">Your name</label><input type="text" id="q-name" autocomplete="name" placeholder="Your name"></div>
     <div class="field"><label for="q-city">Project location</label><select id="q-city" autocomplete="address-level2"><option value="">Select your area</option><option>Cape Coral</option><option>Fort Myers</option><option>North Fort Myers</option><option>Naples</option><option>Port Charlotte</option><option>Other Lee County location</option><option>Other Collier County location</option><option>Other Charlotte County location</option><option>Other location</option></select></div>
     <div class="field"><label for="q-type">Project type</label>
@@ -512,10 +512,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
   <div class="footer-bottom">
     <p>© 2026 Reyes Tile Service Company</p><p>Woman-owned · Southwest Florida</p>
+    <ul class="footer-legal"><li><a href="/privacy">Privacy Policy</a></li><li><a href="/terms">Terms of Service</a></li><li><a href="/accessibility">Accessibility</a></li></ul>
   </div>
  </footer>
 </div>
-<div class="call-bar" aria-label="Contact Reyes Tile">
+<div class="call-bar" role="region" aria-label="Call Reyes Tile">
   <a class="bar-call" href="tel:+12395608243" aria-label="Call now, Reyes Tile at (239) 560-8243"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/><path d="M15 6.2A4.2 4.2 0 0 1 17.8 9M15.4 2.2a8.2 8.2 0 0 1 6.4 6.4"/></svg>Call now</a>
 </div>
 </body>

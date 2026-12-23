@@ -33,7 +33,17 @@
   if(!gallery)return;
   const strip=gallery.querySelector('.photo-strip');
   const motion=matchMedia('(prefers-reduced-motion: reduce)');
-  let visible=false, animation;
+  let visible=false, paused=false, animation;
+  const toggle=document.createElement('button');
+  toggle.type='button';
+  toggle.className='slide-toggle';
+  toggle.textContent='Pause slideshow';
+  toggle.onclick=()=>{
+    paused=!paused;
+    toggle.textContent=paused?'Play slideshow':'Pause slideshow';
+    update();
+  };
+  gallery.append(toggle);
   function advance(){
     const distance=strip.children[1].getBoundingClientRect().left-strip.children[0].getBoundingClientRect().left;
     animation=strip.animate([{transform:'translateX(0)'},{transform:'translateX(-'+distance+'px)'}],
@@ -45,7 +55,7 @@
     };
   }
   function update(){
-    if(motion.matches || document.hidden || !visible){
+    if(paused || motion.matches || document.hidden || !visible){
       if(animation)animation.pause();
     }else if(animation)animation.play();
     else advance();
