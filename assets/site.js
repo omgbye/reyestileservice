@@ -3,7 +3,7 @@
   var nav=document.querySelector('.main-nav');
   var toggle=document.querySelector('.menu-toggle');
   if(nav&&toggle){
-    function menu(open){nav.dataset.menuOpen=String(open);toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'Close navigation':'Open navigation');}
+    function menu(open){document.querySelector(".call-bar")?.classList.toggle("menu-active",open);nav.dataset.menuOpen=String(open);toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'Close navigation':'Open navigation');}
     toggle.addEventListener('click',function(){menu(toggle.getAttribute('aria-expanded')!=='true');});
     nav.querySelectorAll('.nav-links a').forEach(function(link){link.addEventListener('click',function(){menu(false);});});
     document.addEventListener('keydown',function(event){if(event.key==='Escape'&&toggle.getAttribute('aria-expanded')==='true'){menu(false);toggle.focus();}});
@@ -59,11 +59,11 @@
   }).observe(gallery);
 })();
 
-const heroCall=document.querySelector('.hero-btns .call');
+const heroCall=document.querySelector('.hero-btns .call,.story-cta-btns .call');
 const floatingCall=document.querySelector('.call-bar');
 if(heroCall && floatingCall){
   new IntersectionObserver(([entry])=>{
-    floatingCall.classList.toggle('in-hero',entry.boundingClientRect.bottom>70);
+    floatingCall.classList.toggle('in-hero',entry.isIntersecting);
   },{rootMargin:'-70px 0px 0px 0px',threshold:[0,1]}).observe(heroCall);
 }
 

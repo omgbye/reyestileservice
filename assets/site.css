@@ -637,10 +637,7 @@ footer nav{max-width:500px}
  .trust span,.stat-card span{text-wrap:balance}
 }
 
-.mobile-call{display:none}
 @media(max-width:980px){
- .desktop-call{display:none}
- .mobile-call{display:inline}
  .hero-btns{justify-content:center}
  .hero-btns .btn.call,.call-bar a{flex:none;width:164px;min-height:48px;padding:12px 18px;font-size:18px;line-height:1.2;border-radius:32px}
  .call-bar{width:max-content;margin-inline:auto;border-radius:38px;padding:4px}
@@ -650,24 +647,32 @@ footer nav{max-width:500px}
  #kitchen-h{font-size:clamp(1.125rem,5.8vw,2rem);line-height:1.18}
  #bath-h{font-size:clamp(1.25rem,6.4vw,2rem);line-height:1.18}
 }
-.main-nav .nav-cta{display:flex;flex:none}
-.header-number{display:inline-flex;align-items:center;min-height:44px;color:var(--lime);white-space:nowrap;font:700 18px/1 "Inter Tight",Inter,sans-serif;letter-spacing:-.015em}
-@media(max-width:1240px) and (min-width:981px), (max-width:660px){
- .main-nav .nav-cta .btn{display:none}
+/* Dark glass navigation */
+.main-nav{background:transparent;isolation:isolate}
+.main-nav::before{
+ content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;
+ background:rgba(6,9,14,.74);box-shadow:inset 0 0 0 1px #ffffff26,0 5px 18px #080e181c;
+ -webkit-backdrop-filter:blur(22px) saturate(145%);backdrop-filter:blur(22px) saturate(145%)
 }
-@media(max-width:600px){
- .main-nav .legacy-brand{flex:0 1 auto}
- .main-nav .legacy-lockup{flex:0 1 auto}
- .main-nav .menu-toggle{margin-left:0}
- .main-nav{gap:7px;padding-inline:8px}
- .header-number{font-size:clamp(14px,3.9vw,18px)}
+.hero-copy p a,.story-cta p a{font-weight:700;color:inherit;text-underline-offset:3px;white-space:nowrap}
+@media(max-width:980px){
+ .main-nav .nav-links{
+  background:rgba(6,9,14,.68);border:1px solid #ffffff30;
+  -webkit-backdrop-filter:blur(18px) saturate(145%);backdrop-filter:blur(18px) saturate(145%);
+  box-shadow:0 14px 30px #080e1838
+ }
+ .main-nav .nav-links a{color:#fff}
+ .main-nav .nav-links a[aria-current="page"]{color:var(--lime)}
+ .hero-btns .btn.call,.call-bar .bar-call,.story-cta-btns .btn.call{
+  background:var(--lime);color:#14181e;font:750 18px/1.2 Inter,sans-serif;
+  border-radius:40px;min-height:50px;box-shadow:0 4px 12px #09152824,inset 0 1px 0 #ffffff66
+ }
+ .call-bar{background:rgba(9,12,17,.78);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+ .call-bar.menu-active{display:none}
 }
-.header-number{text-decoration:none}
-@media(max-width:359px){
- .main-nav .brand-icon{width:32px;height:30px}
- .main-nav .legacy-brand{gap:4px}
+@media(max-width:430px){
+ .main-nav .nav-cta{display:none}
 }
-
 /* FAQ */
 #faq{--panel:#181818;--muted:#aaa;background:#0a0a0a;color:white;padding:clamp(48px,5.7vw,86px) clamp(20px,4vw,66px);border-radius:24px;margin-bottom:24px;scroll-margin-top:95px;font-family:Inter,system-ui,sans-serif}
 #faq h2{margin:0;font:600 clamp(36px,4vw,56px)/1.1 Inter,sans-serif;letter-spacing:-.055em}
@@ -707,4 +712,7 @@ footer nav{max-width:500px}
  #faq h2{font-size:clamp(28px,7.9vw,34px);text-wrap:balance}
  #faq .faq-lead{margin:14px 2px 34px;font-size:16px}
  .faq-help{margin:28px 2px 0}
+}
+@media(max-width:980px){
+ .main-nav .nav-links{max-height:calc(100dvh - 100px);overflow-y:auto;overscroll-behavior:contain}
 }
