@@ -731,15 +731,10 @@ footer nav{max-width:500px}
 }
 .hero h1 .h1-area{display:block;font-size:.52em;letter-spacing:-.035em;line-height:1.15;margin-top:.4em}
 
-/* Phone hero: blue fills the first screen; headline left, photo right, fixed call bar is the button */
-.hero-copy>.hero-short{display:none}
+/* Phones: original stacked hero; the fixed call bar stays visible and replaces the hero button */
+.pill .on-phone{display:none}
 @media(max-width:640px){
- .hero{min-height:calc(100vh - 83px);min-height:calc(100svh - 83px);grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);grid-template-rows:auto auto;align-content:center;column-gap:12px;padding:16px 16px 84px}
- .hero-copy{display:contents}
- .hero h1{grid-column:1;grid-row:1;align-self:center;margin:0;width:min-content;font-size:clamp(30px,10vw,60px);line-height:1.06;text-wrap:wrap}
- .hero-media{grid-column:2;grid-row:1;margin:0;height:auto;min-height:clamp(230px,46vh,440px);min-height:clamp(230px,46svh,440px);border-radius:18px}
- .hero-media>img{object-position:52% center}
- .hero-media .stat-card,.hero-copy>.pill,.hero-copy>.hero-long,.hero-copy>.trust,.hero-copy>.hero-btns{display:none}
- .hero-copy>.hero-short{display:block;grid-column:1/-1;grid-row:2;margin:24px 0 0;color:#fff;font-size:clamp(18px,5.4vw,26px);font-weight:600;line-height:1.35;text-align:center}
+ .pill .on-phone{display:inline}
+ .pill .on-wide,.hero h1 .h1-area,.hero-btns{display:none}
  .call-bar.in-hero:not(.menu-active),.call-bar.reading-faq:not(.menu-active){display:grid}
 }
