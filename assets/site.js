@@ -43,9 +43,9 @@
   }
   function slide(direction){
     if(moving)return;
-    const distance=strip.children[1].offsetLeft-strip.children[0].offsetLeft;
     const back=direction<0;
     if(back)strip.prepend(strip.lastElementChild);
+    const distance=strip.children[1].getBoundingClientRect().left-strip.children[0].getBoundingClientRect().left;
     const shift='translateX(-'+distance+'px)';
     moving=true;
     const anim=strip.animate({transform:back?[shift,'translateX(0)']:['translateX(0)',shift]},

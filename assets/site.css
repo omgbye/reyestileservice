@@ -628,9 +628,9 @@ footer nav{max-width:500px}
 .photo-window{overflow:auto;border-radius:20px}
 .showcase.ready .photo-window{overflow:hidden;touch-action:pan-y pinch-zoom}
 .photo-strip{display:flex;gap:12px}
-.photo-strip img{flex:none;width:calc((100% - 24px)/3);height:clamp(240px,29vw,425px);object-fit:cover;border-radius:18px}
+.photo-strip img{flex:none;width:auto;max-width:none;height:clamp(240px,26vw,380px);object-fit:cover;border-radius:18px}
 @media(max-width:760px){
- .photo-strip img{width:83%;height:clamp(255px,78vw,360px)}
+ .photo-strip img{height:min(59vw,310px)}
  .showcase-head{margin:0 0 10px}
  .photo-controls:not([hidden]){gap:4px}
 }
