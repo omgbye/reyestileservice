@@ -730,3 +730,18 @@ footer nav{max-width:500px}
  .faq-list details p:last-child{padding-bottom:20px}
 }
 .hero h1 .h1-area{display:block;font-size:.52em;letter-spacing:-.035em;line-height:1.15;margin-top:.4em}
+
+/* Phone hero: headline left, photo right, one line below; the fixed call bar is the button */
+.hero-copy>.hero-short{display:none}
+@media(max-width:640px){
+ .hero{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);grid-template-rows:1fr auto auto 1fr;column-gap:14px;padding:16px}
+ .hero-copy{display:contents}
+ .hero-copy>.pill{grid-column:1;grid-row:2;justify-self:start;font-size:12px}
+ .hero h1{grid-column:1;grid-row:3;margin:12px 0 0;font-size:clamp(25px,8.1vw,46px);text-wrap:wrap}
+ .hero-media{grid-column:2;grid-row:1/5;margin:0;height:auto;min-height:clamp(200px,56vw,340px);border-radius:15px}
+ .hero-media>img{object-position:55% center}
+ .hero-media .stat-card,.hero-copy>.hero-long,.hero-copy>.trust{display:none}
+ .hero-copy>.hero-short{display:block;grid-column:1/-1;margin:16px 0 2px;font-size:16px}
+ .hero-copy>.hero-btns{display:none}
+ .call-bar.in-hero:not(.menu-active),.call-bar.reading-faq:not(.menu-active){display:grid}
+}
