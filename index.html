@@ -126,13 +126,13 @@
 <div class="wrap">
 <header class="site-header">
   <nav class="main-nav" aria-label="Main navigation">
-    <a class="logo" href="#top" aria-label="Reyes Tile Service Company, home">
-  <svg class="brand-icon" width="66" height="58" viewBox="0 0 66 58" aria-hidden="true" focusable="false">
-    <path d="M44 2 64 14.5 44 27 24 14.5Z" fill="var(--blue)"/>
-    <path d="M22 16 42 28.5 22 41 2 28.5Z" fill="var(--blue)"/>
-    <path d="M44 30 64 42.5 44 55 24 42.5Z" fill="var(--lime)"/>
-  </svg>
-  <span class="brand-wordmark" aria-hidden="true"><strong>REYES</strong><span>TILE SERVICE COMPANY</span></span>
+    <a class="logo legacy-brand" href="#top" aria-label="Reyes Tile Service Company, home">
+   <svg class="brand-icon" width="66" height="58" viewBox="0 0 66 58" aria-hidden="true" focusable="false">
+     <path d="M44 2 64 14.5 44 27 24 14.5Z" fill="var(--blue)"/>
+     <path d="M22 16 42 28.5 22 41 2 28.5Z" fill="var(--blue)"/>
+     <path d="M44 30 64 42.5 44 55 24 42.5Z" fill="var(--lime)"/>
+   </svg>
+   <span class="legacy-lockup" aria-hidden="true"><span class="legacy-wordmark"><img src="assets/legacy-logo.png" width="1384" height="115" alt=""></span><span class="legacy-subtitle">SERVICE COMPANY</span></span>
  </a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-links" aria-label="Open navigation"><span></span><span></span><span></span></button>
     <div class="nav-links" id="site-links">
@@ -170,9 +170,41 @@
   </div>
 </div>
 
+
+<!-- COUNTY SERVICE AREA TICKER -->
+<section class="county-ticker" aria-labelledby="county-ticker-h">
+  <div class="county-ticker-head">
+    <h2 id="county-ticker-h">Proudly serving Southwest Florida</h2>
+    <button class="county-ticker-toggle" type="button" aria-label="Pause county logo ticker" aria-pressed="false">
+      <span class="ticker-play-icon" aria-hidden="true">Ⅱ</span><span class="ticker-toggle-text">Pause</span>
+    </button>
+  </div>
+  <div class="county-marquee">
+    <div class="county-marquee-track">
+      <ul class="county-logo-group" aria-label="Counties we serve">
+      <li class="county-logo"><img src="assets/lee-county.webp" width="1050" height="390" alt="Lee County, Southwest Florida" decoding="async" loading="lazy"></li>
+      <li class="county-logo"><img src="assets/collier-county.webp" width="1969" height="837" alt="Collier County, Florida" decoding="async" loading="lazy"></li>
+      <li class="county-logo"><img src="assets/charlotte-county.svg" width="490" height="266" alt="Charlotte County, Florida" decoding="async" loading="lazy"></li>
+      <li class="county-logo county-logo-duplicate" aria-hidden="true"><img src="assets/lee-county.webp" width="1050" height="390" alt="" decoding="async" loading="lazy"></li>
+      <li class="county-logo county-logo-duplicate" aria-hidden="true"><img src="assets/collier-county.webp" width="1969" height="837" alt="" decoding="async" loading="lazy"></li>
+      <li class="county-logo county-logo-duplicate" aria-hidden="true"><img src="assets/charlotte-county.svg" width="490" height="266" alt="" decoding="async" loading="lazy"></li>
+      </ul>
+      <ul class="county-logo-group county-group-clone" aria-hidden="true">
+      <li class="county-logo county-logo-duplicate" aria-hidden="true"><img src="assets/lee-county.webp" width="1050" height="390" alt="" decoding="async" loading="lazy"></li>
+      <li class="county-logo county-logo-duplicate" aria-hidden="true"><img src="assets/collier-county.webp" width="1969" height="837" alt="" decoding="async" loading="lazy"></li>
+      <li class="county-logo county-logo-duplicate" aria-hidden="true"><img src="assets/charlotte-county.svg" width="490" height="266" alt="" decoding="async" loading="lazy"></li>
+      <li class="county-logo county-logo-duplicate" aria-hidden="true"><img src="assets/lee-county.webp" width="1050" height="390" alt="" decoding="async" loading="lazy"></li>
+      <li class="county-logo county-logo-duplicate" aria-hidden="true"><img src="assets/collier-county.webp" width="1969" height="837" alt="" decoding="async" loading="lazy"></li>
+      <li class="county-logo county-logo-duplicate" aria-hidden="true"><img src="assets/charlotte-county.svg" width="490" height="266" alt="" decoding="async" loading="lazy"></li>
+      </ul>
+    </div>
+  </div>
+  <p class="county-ticker-note">County logos identify our service areas; no government affiliation or endorsement is implied.</p>
+</section>
+
 <!-- YEARS BAND -->
 <div class="years-band">
-  <p>Craftsmanship built on <span class="years-num">26 years</span> of experience.</p>
+  <p>Built on <span class="years-num">26 years</span> of experience.</p>
   <div class="years-badges">
   <svg class="years-badge" viewBox="0 0 200 200" role="img" aria-label="Celebrating 26 years of business" focusable="false">
     <title>Celebrating 26 years of business</title>
@@ -424,27 +456,45 @@
 </div>
 </div>
 </main>
-<footer>
-  <div>
-    <a class="logo" href="#top" aria-label="Reyes Tile Service Company, home">
-  <svg class="brand-icon" width="66" height="58" viewBox="0 0 66 58" aria-hidden="true" focusable="false">
-    <path d="M44 2 64 14.5 44 27 24 14.5Z" fill="var(--blue)"/>
-    <path d="M22 16 42 28.5 22 41 2 28.5Z" fill="var(--blue)"/>
-    <path d="M44 30 64 42.5 44 55 24 42.5Z" fill="var(--lime)"/>
-  </svg>
-  <span class="brand-wordmark" aria-hidden="true"><strong>REYES</strong><span>TILE SERVICE COMPANY</span></span>
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a class="logo legacy-brand" href="#top" aria-label="Reyes Tile Service Company, home">
+   <svg class="brand-icon" width="66" height="58" viewBox="0 0 66 58" aria-hidden="true" focusable="false">
+     <path d="M44 2 64 14.5 44 27 24 14.5Z" fill="var(--blue)"/>
+     <path d="M22 16 42 28.5 22 41 2 28.5Z" fill="var(--blue)"/>
+     <path d="M44 30 64 42.5 44 55 24 42.5Z" fill="var(--lime)"/>
+   </svg>
+   <span class="legacy-lockup" aria-hidden="true"><span class="legacy-wordmark"><img src="assets/legacy-logo.png" width="1384" height="115" alt=""></span><span class="legacy-subtitle">SERVICE COMPANY</span></span>
  </a>
-    <p style="margin-top:16px">Family-owned tile and marble installation. Founded by Marina Reyes. Bathrooms, kitchens, floors, and commercial projects.</p>
-    <p class="service-line">Serving Cape Coral, Fort Myers, North Fort Myers, Naples, and Port Charlotte<span>Tile and marble installation across Lee County and Collier County. Woman-owned business. 26 years in business.</span></p>
-    <div class="footer-contact">
-      <a class="phone" href="tel:+12395608243" aria-label="Call Reyes Tile Service Company at (239) 560-8243">(239) 560-8243</a>
-      <a class="addr" href="https://www.google.com/maps/search/?api=1&amp;query=3444+Marinatown+Ln%2C+North+Fort+Myers%2C+FL+33903" target="_blank" rel="noopener" aria-label="Open directions to Reyes Tile Service Company, 3444 Marinatown Ln, North Fort Myers, FL 33903">3444 Marinatown Ln, North Fort Myers, FL 33903</a>
+      <p>Family-owned tile and marble installation. Built on the craftsmanship of Marina Reyes and her crews.</p>
+    </div>
+    <div class="footer-cta">
+      <h2>Let’s talk tile.</h2>
+      <a href="#quote" class="footer-quote-pill">Request a free estimate <span aria-hidden="true">↗</span></a>
     </div>
   </div>
-  <nav aria-label="Footer">
-    <a href="#top">Home</a> <a href="our-story.html">Our Story</a> <a href="#services">Services</a> <a href="#work">Our Work</a> <a href="#service-areas">Service Areas</a> <a href="#quote">Get a quote</a>
-  </nav>
-</footer>
+  <div class="footer-main">
+    <div class="footer-column">
+      <h3>Explore</h3>
+      <nav class="footer-links" aria-label="Footer navigation">
+       <a href="#top">Home</a><a href="our-story.html">Our Story</a><a href="#services">Services</a><a href="#work">Our Work</a><a href="#service-areas">Service Areas</a>
+      </nav>
+    </div>
+    <div class="footer-column">
+      <h3>Service areas</h3>
+      <ul><li>Cape Coral &amp; Fort Myers</li><li>Lee County</li><li>Naples &amp; Collier County</li><li>Port Charlotte</li></ul>
+    </div>
+    <div class="footer-column footer-reach">
+      <h3>Contact</h3>
+      <a class="footer-phone" href="tel:+12395608243">(239) 560-8243</a>
+      <a class="footer-address" href="https://www.google.com/maps/search/?api=1&amp;query=3444+Marinatown+Ln%2C+North+Fort+Myers%2C+FL+33903" target="_blank" rel="noopener">3444 Marinatown Ln<br>North Fort Myers, FL 33903 <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Reyes Tile Service Company</p><p>Woman-owned · Southwest Florida</p>
+  </div>
+ </footer>
 </div>
 <div class="call-bar" aria-label="Contact Reyes Tile">
   <a class="bar-call" href="tel:+12395608243"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" fill="currentColor"/></svg>Call us</a>
