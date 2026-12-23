@@ -731,17 +731,15 @@ footer nav{max-width:500px}
 }
 .hero h1 .h1-area{display:block;font-size:.52em;letter-spacing:-.035em;line-height:1.15;margin-top:.4em}
 
-/* Phone hero: fills the first screen; photo runs down the right and fades into the blue, big headline over it */
-.hero-copy>.hero-short{display:none}
+/* Phone hero: fills the first screen; photo takes the space above the headline so the tile work stays visible, then fades into the blue */
 @media(max-width:640px){
  .hero{position:relative;display:flex;flex-direction:column;min-height:calc(100vh - 83px);min-height:calc(100svh - 83px)}
- .hero-copy{position:relative;z-index:1;flex:1;justify-content:flex-end;padding:20px 20px 92px}
+ .hero-copy{position:relative;z-index:1;flex:none;padding:0 20px 92px}
  .hero h1{margin:0;font-size:clamp(40px,14.4vw,84px);line-height:1.04;text-wrap:wrap}
  .hero h1 .h1-area{font-size:.5em}
- .hero-media{position:absolute;inset:0 0 0 auto;width:84%;height:auto;min-height:0;margin:0;border-radius:0}
- .hero-media>img{height:100%;object-position:49% center}
- .hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(to right,var(--blue) 0,transparent 50%),linear-gradient(to top,var(--blue) 24%,transparent 64%)}
- .hero-media .stat-card,.hero-copy>.pill,.hero-copy>.hero-long,.hero-copy>.trust,.hero-copy>.hero-btns{display:none}
- .hero-copy>.hero-short{display:block;margin:14px 0 0;color:#fff;font-size:clamp(18px,5.4vw,26px);font-weight:600;line-height:1.35}
+ .hero-media{order:-1;flex:1 1 0;height:auto;min-height:230px;margin:0;border-radius:0}
+ .hero-media>img{height:100%;object-position:43% center}
+ .hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,var(--blue) 0,transparent 20%)}
+ .hero-media .stat-card,.hero-copy>.pill,.hero-copy>p,.hero-copy>.trust,.hero-copy>.hero-btns{display:none}
  .call-bar.in-hero:not(.menu-active),.call-bar.reading-faq:not(.menu-active){display:grid}
 }
