@@ -73,6 +73,8 @@ if(heroCall && floatingCall){
   const pane=layout.querySelector('#faq-answer');
   const wide=matchMedia('(min-width:851px)');
   const entries=[...layout.querySelectorAll('details')];
+  const feedback=pane.querySelector('.helpful');
+  const result=pane.querySelector('.faq-result');
   let selected=0, topic;
   const buttons=entries.map((item,i)=>{
     if(item.previousElementSibling.matches('h3'))topic=item.previousElementSibling.textContent;
@@ -82,6 +84,9 @@ if(heroCall && floatingCall){
     button.dataset.topic=topic;
     button.setAttribute('aria-controls',pane.id);
     item.before(button);
+    const signature=pane.querySelector('.signature').cloneNode(true);
+    signature.lastChild.textContent=topic;
+    item.append(signature);
     button.onclick=()=>{
       select(i);
       const rect=pane.getBoundingClientRect();
@@ -89,7 +94,13 @@ if(heroCall && floatingCall){
       else if(rect.bottom>innerHeight && rect.top>110)
         window.scrollBy(0,Math.min(rect.top-104,rect.bottom-innerHeight+16));
     };
-    item.addEventListener('toggle',()=>{if(!wide.matches && item.open)selected=i});
+    item.addEventListener('toggle',()=>{
+      if(wide.matches||!item.open)return;
+      selected=i;
+      entries.forEach(other=>{if(other!==item)other.open=false});
+      if(item.getBoundingClientRect().top<85 && item.getBoundingClientRect().bottom>0)
+        item.scrollIntoView({block:'start'});
+    });
     return button;
   });
   function select(i){
@@ -100,8 +111,16 @@ if(heroCall && floatingCall){
     label.textContent=buttons[i].dataset.topic;
     const heading=document.createElement('h3');
     heading.textContent=buttons[i].textContent;
-    pane.firstElementChild.replaceChildren(label,heading,entries[i].querySelector('p').cloneNode(true));
+    pane.firstElementChild.replaceChildren(heading,label,...Array.from(entries[i].querySelectorAll('p'),p=>p.cloneNode(true)));
+    feedback.hidden=false;
+    result.replaceChildren();
   }
+  feedback.onclick=e=>{
+    if(!e.target.matches('button'))return;
+    feedback.hidden=true;
+    if(e.target.textContent==='Yes')result.textContent='Glad that helped.';
+    else result.append('Call us at ',layout.querySelector('.faq-help a').cloneNode(true));
+  };
   function resize(){
     layout.classList.toggle('split',wide.matches);
     pane.hidden=!wide.matches;
@@ -114,4 +133,7 @@ if(heroCall && floatingCall){
   }
   wide.addEventListener('change',resize);
   resize();
+  if(floatingCall)new IntersectionObserver(([entry])=>{
+    floatingCall.classList.toggle('reading-faq',entry.isIntersecting);
+  }).observe(layout.closest('section'));
 })();
