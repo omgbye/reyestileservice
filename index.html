@@ -2,6 +2,17 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-528L59MJ');</script>
+<!-- End Google Tag Manager -->
+<script>
+if (/^\/(index|our-story)\.html$/.test(location.pathname))
+  history.replaceState(null, '', (location.pathname === '/index.html' ? '/' : '/our-story') + location.search + location.hash);
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <title>Tile &amp; Marble Installation in Southwest Florida | Reyes Tile</title>
@@ -118,10 +129,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css">
-<script src="assets/site.js" defer></script>
+<link rel="stylesheet" href="assets/site.css?v=26b">
+<script src="assets/site.js?v=26b" defer></script>
 </head>
 <body class="home-body">
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-528L59MJ"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <a class="skip" href="#main">Skip to content</a>
 <div class="wrap">
 <header class="site-header">
@@ -137,7 +150,7 @@
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-links" aria-label="Open navigation"><span></span><span></span><span></span></button>
     <div class="nav-links" id="site-links">
       <a href="#top" aria-current="page">Home</a>
-      <a href="our-story.html">Our Story</a>
+      <a href="our-story">Our Story</a>
       <a href="#services">Services</a>
       <a href="#work">Our Work</a>
       <a href="#service-areas">Service Areas</a>
@@ -159,6 +172,7 @@
       <a class="btn call" href="tel:+12395608243" aria-label="Call Reyes Tile Service Company at (239) 560-8243">Call (239) 560-8243</a>
     </div>
     <div class="trust">
+      <span><b>✓</b> Licensed and Insured</span>
       <span><b>✓</b> Free on-site measure</span>
       <span><b>✓</b> Written quote before we start</span>
       <span><b>✓</b> Clean job sites</span>
@@ -174,7 +188,7 @@
 <!-- COUNTY SERVICE AREA TICKER -->
 <section class="county-ticker" aria-labelledby="county-ticker-h">
   <div class="county-ticker-head">
-    <h2 id="county-ticker-h">Proudly serving Southwest Florida</h2>
+    <h2 id="county-ticker-h">Serving Lee, Collier &amp; Charlotte Counties</h2>
     <button class="county-ticker-toggle" type="button" aria-label="Pause county logo ticker" aria-pressed="false">
       <span class="ticker-play-icon" aria-hidden="true">Ⅱ</span><span class="ticker-toggle-text">Pause</span>
     </button>
@@ -182,20 +196,20 @@
   <div class="county-marquee">
     <div class="county-marquee-track">
       <ul class="county-logo-group" aria-label="Counties we serve">
-      <li class="county-logo"><img src="assets/lee-county.webp" width="1050" height="390" alt="Lee County, Southwest Florida" decoding="async" loading="lazy"></li>
-      <li class="county-logo"><img src="assets/collier-county.webp" width="1969" height="837" alt="Collier County, Florida" decoding="async" loading="lazy"></li>
-      <li class="county-logo"><img src="assets/charlotte-county.svg" width="490" height="266" alt="Charlotte County, Florida" decoding="async" loading="lazy"></li>
-      <li class="county-logo county-logo-duplicate" aria-hidden="true"><img src="assets/lee-county.webp" width="1050" height="390" alt="" decoding="async" loading="lazy"></li>
-      <li class="county-logo county-logo-duplicate" aria-hidden="true"><img src="assets/collier-county.webp" width="1969" height="837" alt="" decoding="async" loading="lazy"></li>
-      <li class="county-logo county-logo-duplicate" aria-hidden="true"><img src="assets/charlotte-county.svg" width="490" height="266" alt="" decoding="async" loading="lazy"></li>
+      <li class="county-logo"><img src="assets/lee-county.webp" width="1050" height="390" alt="Lee County, Southwest Florida" decoding="async" loading="eager"></li>
+      <li class="county-logo"><img src="assets/collier-county.webp" width="1969" height="837" alt="Collier County, Florida" decoding="async" loading="eager"></li>
+      <li class="county-logo"><img src="assets/charlotte-county.svg" width="490" height="266" alt="Charlotte County, Florida" decoding="async" loading="eager"></li>
+      <li class="county-logo county-logo-duplicate" aria-hidden="true"><img src="assets/lee-county.webp" width="1050" height="390" alt="" decoding="async" loading="eager"></li>
+      <li class="county-logo county-logo-duplicate" aria-hidden="true"><img src="assets/collier-county.webp" width="1969" height="837" alt="" decoding="async" loading="eager"></li>
+      <li class="county-logo county-logo-duplicate" aria-hidden="true"><img src="assets/charlotte-county.svg" width="490" height="266" alt="" decoding="async" loading="eager"></li>
       </ul>
       <ul class="county-logo-group county-group-clone" aria-hidden="true">
-      <li class="county-logo county-logo-duplicate" aria-hidden="true"><img src="assets/lee-county.webp" width="1050" height="390" alt="" decoding="async" loading="lazy"></li>
-      <li class="county-logo county-logo-duplicate" aria-hidden="true"><img src="assets/collier-county.webp" width="1969" height="837" alt="" decoding="async" loading="lazy"></li>
-      <li class="county-logo county-logo-duplicate" aria-hidden="true"><img src="assets/charlotte-county.svg" width="490" height="266" alt="" decoding="async" loading="lazy"></li>
-      <li class="county-logo county-logo-duplicate" aria-hidden="true"><img src="assets/lee-county.webp" width="1050" height="390" alt="" decoding="async" loading="lazy"></li>
-      <li class="county-logo county-logo-duplicate" aria-hidden="true"><img src="assets/collier-county.webp" width="1969" height="837" alt="" decoding="async" loading="lazy"></li>
-      <li class="county-logo county-logo-duplicate" aria-hidden="true"><img src="assets/charlotte-county.svg" width="490" height="266" alt="" decoding="async" loading="lazy"></li>
+      <li class="county-logo county-logo-duplicate" aria-hidden="true"><img src="assets/lee-county.webp" width="1050" height="390" alt="" decoding="async" loading="eager"></li>
+      <li class="county-logo county-logo-duplicate" aria-hidden="true"><img src="assets/collier-county.webp" width="1969" height="837" alt="" decoding="async" loading="eager"></li>
+      <li class="county-logo county-logo-duplicate" aria-hidden="true"><img src="assets/charlotte-county.svg" width="490" height="266" alt="" decoding="async" loading="eager"></li>
+      <li class="county-logo county-logo-duplicate" aria-hidden="true"><img src="assets/lee-county.webp" width="1050" height="390" alt="" decoding="async" loading="eager"></li>
+      <li class="county-logo county-logo-duplicate" aria-hidden="true"><img src="assets/collier-county.webp" width="1969" height="837" alt="" decoding="async" loading="eager"></li>
+      <li class="county-logo county-logo-duplicate" aria-hidden="true"><img src="assets/charlotte-county.svg" width="490" height="266" alt="" decoding="async" loading="eager"></li>
       </ul>
     </div>
   </div>
@@ -206,60 +220,8 @@
 <div class="years-band">
   <p>Built on <span class="years-num">26 years</span> of experience.</p>
   <div class="years-badges">
-  <svg class="years-badge" viewBox="0 0 200 200" role="img" aria-label="Celebrating 26 years of business" focusable="false">
-    <title>Celebrating 26 years of business</title>
-    <defs>
-      <path id="badge-top" d="M26,100 A74,74 0 0 1 174,100" fill="none"/>
-      <path id="badge-bottom" d="M10,100 A90,90 0 0 0 190,100" fill="none"/>
-      <path id="badge-star" d="M0,-7 L1.65,-2.27 L6.66,-2.16 L2.67,0.87 L4.11,5.66 L0,2.8 L-4.11,5.66 L-2.67,0.87 L-6.66,-2.16 L-1.65,-2.27 Z"/>
-    </defs>
-    <circle cx="100" cy="100" r="98" fill="#0b4bff"/>
-    <circle cx="100" cy="100" r="96.5" fill="none" stroke="#c8f169" stroke-width="3"/>
-    <circle cx="100" cy="100" r="67" fill="#f2f3f7" stroke="#c8f169" stroke-width="4"/>
-    <text font-family="'Inter Tight',Inter,sans-serif" font-size="16.5" font-weight="800" letter-spacing="2.5" fill="#ffffff"><textPath href="#badge-top" startOffset="50%" text-anchor="middle">CELEBRATING</textPath></text>
-    <text font-family="'Inter Tight',Inter,sans-serif" font-size="16.5" font-weight="800" letter-spacing="2.5" fill="#ffffff"><textPath href="#badge-bottom" startOffset="50%" text-anchor="middle">OF BUSINESS</textPath></text>
-    <g fill="#c8f169">
-      <use href="#badge-star" transform="translate(17,80)"/>
-      <use href="#badge-star" transform="translate(15,100)"/>
-      <use href="#badge-star" transform="translate(17,120)"/>
-      <use href="#badge-star" transform="translate(183,80)"/>
-      <use href="#badge-star" transform="translate(185,100)"/>
-      <use href="#badge-star" transform="translate(183,120)"/>
-    </g>
-    <text x="100" y="110" text-anchor="middle" font-family="'Inter Tight',Inter,sans-serif" font-size="62" font-weight="800" letter-spacing="-2" fill="#171b21">26</text>
-    <text x="102" y="136" text-anchor="middle" font-family="'Inter Tight',Inter,sans-serif" font-size="21" font-weight="800" letter-spacing="4" fill="#171b21">YEARS</text>
-  </svg>
-  <svg class="years-badge" viewBox="0 0 200 200" role="img" aria-label="Women owned business" focusable="false">
-    <title>Women owned business</title>
-    <defs>
-      <path id="women-top" d="M26,100 A74,74 0 0 1 174,100" fill="none"/>
-      <path id="women-bottom" d="M10,100 A90,90 0 0 0 190,100" fill="none"/>
-      <path id="women-star" d="M0,-7 L1.65,-2.27 L6.66,-2.16 L2.67,0.87 L4.11,5.66 L0,2.8 L-4.11,5.66 L-2.67,0.87 L-6.66,-2.16 L-1.65,-2.27 Z"/>
-      <clipPath id="women-clip"><circle cx="100" cy="100" r="65"/></clipPath>
-    </defs>
-    <circle cx="100" cy="100" r="98" fill="#0b4bff"/>
-    <circle cx="100" cy="100" r="96.5" fill="none" stroke="#c8f169" stroke-width="3"/>
-    <circle cx="100" cy="100" r="67" fill="#f2f3f7"/>
-    <g clip-path="url(#women-clip)">
-      <path fill="#171b21" d="M62,162 C45,138 42,102 54,72 C65,45 88,33 110,37 C128,40 140,53 142,70 C143,79 141,86 148,95 L140,101 C143,105 143,108 140,111 C143,115 142,120 137,123 C130,128 121,127 116,133 C112,143 117,154 130,162 Z"/>
-      <g fill="none" stroke="#f2f3f7" stroke-width="5.5" stroke-linecap="round">
-        <path d="M106,44 C84,58 65,90 59,134"/>
-        <path d="M117,50 C93,66 75,97 71,142"/>
-        <path d="M126,60 C103,77 87,105 85,146"/>
-      </g>
-    </g>
-    <circle cx="100" cy="100" r="67" fill="none" stroke="#c8f169" stroke-width="4"/>
-    <text font-family="'Inter Tight',Inter,sans-serif" font-size="16" font-weight="800" letter-spacing="2.2" fill="#ffffff"><textPath href="#women-top" startOffset="50%" text-anchor="middle">WOMEN OWNED</textPath></text>
-    <text font-family="'Inter Tight',Inter,sans-serif" font-size="16.5" font-weight="800" letter-spacing="4" fill="#ffffff"><textPath href="#women-bottom" startOffset="50%" text-anchor="middle">BUSINESS</textPath></text>
-    <g fill="#c8f169">
-      <use href="#women-star" transform="translate(17,80)"/>
-      <use href="#women-star" transform="translate(15,100)"/>
-      <use href="#women-star" transform="translate(17,120)"/>
-      <use href="#women-star" transform="translate(183,80)"/>
-      <use href="#women-star" transform="translate(185,100)"/>
-      <use href="#women-star" transform="translate(183,120)"/>
-    </g>
-  </svg>
+    <img class="years-badge" src="assets/women-owned.jpg" alt="Women owned business" width="554" height="554">
+    <img class="years-badge" src="assets/26-years.jpg" alt="Celebrating 26 years of business" width="542" height="566">
   </div>
 </div>
 
@@ -271,7 +233,7 @@
   </div>
   <div>
     <p>Marina Reyes started in Miami real estate, where clients kept asking for trusted tile work. She launched her own company, relocated to Cape Coral, and built a woman-owned tile business that has served Southwest Florida for 26 years.</p>
-    <a class="story-link" href="our-story.html">Read Our Story <span aria-hidden="true">→</span></a>
+    <a class="story-link" href="our-story">Read Our Story <span aria-hidden="true">→</span></a>
   </div>
 </section>
 
@@ -478,7 +440,7 @@
     <div class="footer-column">
       <h3>Explore</h3>
       <nav class="footer-links" aria-label="Footer navigation">
-       <a href="#top">Home</a><a href="our-story.html">Our Story</a><a href="#services">Services</a><a href="#work">Our Work</a><a href="#service-areas">Service Areas</a>
+       <a href="#top">Home</a><a href="our-story">Our Story</a><a href="#services">Services</a><a href="#work">Our Work</a><a href="#service-areas">Service Areas</a>
       </nav>
     </div>
     <div class="footer-column">

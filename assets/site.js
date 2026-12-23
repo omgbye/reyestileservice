@@ -25,7 +25,7 @@
     ticker.dataset.ready='true';
   }
   // Compatibility with legacy story hash links.
-  if(document.body.classList.contains('home-body')&&['#/our-story','#our-story'].includes(location.hash)){location.replace('our-story.html');return;}
+  if(document.body.classList.contains('home-body')&&['#/our-story','#our-story'].includes(location.hash)){location.replace('our-story');return;}
   var form=document.getElementById('quote-form');
   if(!form)return;
   form.addEventListener('submit',function(e){

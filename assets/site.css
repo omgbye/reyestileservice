@@ -638,3 +638,28 @@ footer nav{max-width:500px}
  .county-ticker-note{font-size:11px}
  .years-band,.county-ticker,.site-footer,.main-nav{max-width:100%}
 }
+
+/* Homepage county logos and business badges */
+.county-ticker .county-logo{width:clamp(196px,22vw,300px);height:clamp(88px,9vw,120px)}
+.county-ticker .county-logo img{max-height:95%;max-width:100%}
+.years-band .years-badge{width:clamp(156px,15vw,202px);height:auto;border-radius:50%}
+@media(max-width:800px){
+ .years-band{flex-direction:column;align-items:center}
+ .years-band p{text-align:center}
+ .years-band .years-badges{width:100%;justify-content:center;gap:4%}
+ .years-band .years-badge{width:min(43%,168px)}
+}
+
+@media(max-width:640px){
+ .county-ticker .county-logo{width:clamp(140px,39vw,185px);height:76px}
+ .county-ticker h2{font-size:14px;line-height:1.35;text-wrap:balance}
+ .county-ticker{--ticker-gap:24px}
+ .hero-copy{padding:22px 18px 19px}
+ .hero h1{font-size:clamp(32px,9.5vw,46px);text-wrap:balance}
+ .hero-copy p{font-size:16px;line-height:1.48}
+ .trust{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px}
+ .trust span{display:flex;align-items:baseline;gap:4px;line-height:1.35;white-space:normal}
+ .trust span:not(:last-child){margin-right:0}
+ .years-band p{font-size:clamp(20px,5.6vw,28px)}
+ .years-band{padding:22px 14px}
+}
