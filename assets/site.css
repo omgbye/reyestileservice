@@ -662,3 +662,7 @@ footer nav{max-width:500px}
  .call-bar{width:max-content;margin-inline:auto;border-radius:38px;padding:4px}
 }
 .call-bar.in-hero{display:none}
+@media(max-width:640px){
+ #kitchen-h{font-size:clamp(1.125rem,5.8vw,2rem);line-height:1.18}
+ #bath-h{font-size:clamp(1.25rem,6.4vw,2rem);line-height:1.18}
+}
